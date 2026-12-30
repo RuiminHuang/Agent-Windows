@@ -44,27 +44,30 @@ foreach ($y in 2021..2025) {
 | 8 | 8 | KBS | Knowledge-Based Systems | Elsevier | 8.0 |
 | 9 | 9 | ASOC | Applied Soft Computing | Elsevier | 7.8 |
 | 10 | 10 | Neural Networks | Neural Networks | Elsevier | 7.2 |
-| 11 | 11 | Neurocomputing | Neurocomputing | Elsevier | 6.5* |
-| 12 | 12 | INS | Information Sciences | Elsevier | 6.0 |
-| 13 | 13 | Defence Technology | Defence Technology | KeAi / Elsevier | 5.9* |
-| 14 | 14 | Measurement | Measurement | Elsevier | 5.6* |
-| 15 | 15 | OLT | Optics and Laser Technology | Elsevier | 4.6* |
-| 16 | 16 | IPT | Infrared Physics and Technology | Elsevier | 3.8 |
-| 17 | 17 | OLEN | Optics and Lasers in Engineering | Elsevier | 3.7* |
-| 18 | 18 | Signal Processing | Signal Processing | Elsevier | 3.6* |
-| 19 | 1 | TPAMI | IEEE Transactions on Pattern Analysis and Machine Intelligence | IEEE | 20.4 |
-| 20 | 2 | TIP | IEEE Transactions on Image Processing | IEEE | 15.3 |
-| 21 | 3 | GRSM | IEEE Geoscience and Remote Sensing Magazine | IEEE | 13.7 |
-| 22 | 4 | TCSVT | IEEE Transactions on Circuits and Systems for Video Technology | IEEE | 10.8 |
-| 23 | 5 | TMM | IEEE Transactions on Multimedia | IEEE | 9.9 |
-| 24 | 6 | TGRS | IEEE Transactions on Geoscience and Remote Sensing | IEEE | 9.4 |
-| 25 | 7 | TNNLS | IEEE Transactions on Neural Networks and Learning Systems | IEEE | 8.9* |
-| 26 | 8 | IOTJ | IEEE Internet of Things Journal | IEEE | 8.9* |
-| 27 | 9 | TITS | IEEE Transactions on Intelligent Transportation Systems | IEEE | 8.4* |
-| 28 | 10 | TIM | IEEE Transactions on Instrumentation and Measurement | IEEE | 7.0 |
-| 29 | 11 | J-STARS | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | IEEE | 6.3 |
-| 30 | 12 | TAES | IEEE Transactions on Aerospace and Electronic Systems | IEEE | 5.7* |
-| 31 | 13 | GRSL | IEEE Geoscience and Remote Sensing Letters | IEEE | 4.8 |
-| 32 | 14 | Sensors Journal | IEEE Sensors Journal | IEEE | 4.5* |
-| 33 | 15 | SPL | IEEE Signal Processing Letters | IEEE | 3.9* |
-| 34 | 1 | IJCV | International Journal of Computer Vision | Springer | 10.3 |
+| 11 | 11 | Science of Remote Sensing | Science of Remote Sensing | Elsevier | 7.1 |
+| 12 | 12 | Neurocomputing | Neurocomputing | Elsevier | 6.5* |
+| 13 | 13 | Ocean Engineering | Ocean Engineering | Elsevier | 6.3 |
+| 14 | 14 | INS | Information Sciences | Elsevier | 6.0 |
+| 15 | 15 | Defence Technology | Defence Technology | KeAi / Elsevier | 5.9* |
+| 16 | 16 | Measurement | Measurement | Elsevier | 5.6* |
+| 17 | 17 | IVC | Image and Vision Computing | Elsevier | 5.0 |
+| 18 | 18 | OLT | Optics and Laser Technology | Elsevier | 4.6* |
+| 19 | 19 | IPT | Infrared Physics and Technology | Elsevier | 3.8 |
+| 20 | 20 | OLEN | Optics and Lasers in Engineering | Elsevier | 3.7* |
+| 21 | 21 | Signal Processing | Signal Processing | Elsevier | 3.6* |
+| 22 | 1 | TPAMI | IEEE Transactions on Pattern Analysis and Machine Intelligence | IEEE | 20.4 |
+| 23 | 2 | TIP | IEEE Transactions on Image Processing | IEEE | 15.3 |
+| 24 | 3 | GRSM | IEEE Geoscience and Remote Sensing Magazine | IEEE | 13.7 |
+| 25 | 4 | TCSVT | IEEE Transactions on Circuits and Systems for Video Technology | IEEE | 10.8 |
+| 26 | 5 | TMM | IEEE Transactions on Multimedia | IEEE | 9.9 |
+| 27 | 6 | TGRS | IEEE Transactions on Geoscience and Remote Sensing | IEEE | 9.4 |
+| 28 | 7 | TNNLS | IEEE Transactions on Neural Networks and Learning Systems | IEEE | 8.9* |
+| 29 | 8 | IOTJ | IEEE Internet of Things Journal | IEEE | 8.9* |
+| 30 | 9 | TITS | IEEE Transactions on Intelligent Transportation Systems | IEEE | 8.4* |
+| 31 | 10 | TIM | IEEE Transactions on Instrumentation and Measurement | IEEE | 7.0 |
+| 32 | 11 | J-STARS | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | IEEE | 6.3 |
+| 33 | 12 | TAES | IEEE Transactions on Aerospace and Electronic Systems | IEEE | 5.7* |
+| 34 | 13 | GRSL | IEEE Geoscience and Remote Sensing Letters | IEEE | 4.8 |
+| 35 | 14 | Sensors Journal | IEEE Sensors Journal | IEEE | 4.5* |
+| 36 | 15 | SPL | IEEE Signal Processing Letters | IEEE | 3.9* |
+| 37 | 1 | IJCV | International Journal of Computer Vision | Springer | 10.3 |
